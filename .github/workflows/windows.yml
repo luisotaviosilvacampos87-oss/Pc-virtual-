@@ -1,0 +1,13 @@
+name: Meu Ambiente Windows
+
+on:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - name: Verificar Windows
+        run: |
+          systeminfo
+          echo Ambiente Windows iniciado!
