@@ -8,11 +8,9 @@ jobs:
   windows:
     runs-on: windows-latest
     timeout-minutes: 360
-
     steps:
       - name: Iniciar Windows
         run: |
-          echo Windows iniciado!
           systeminfo
-          echo Ambiente pronto!
+          echo Windows iniciado!
           
